@@ -5,6 +5,8 @@
 
 Grok Mirror 后台是一个 Grok 镜像站，允许多账号共享管理。实现多人同时使用 Grok 服务。
 
+### [视频教程：如何开发一个 AI 镜像站](https://www.bilibili.com/cheese/play/ss490609790?bsource=link_copy)
+
 ## 特点
 
 - 提供与官网同等的极致体验。
